@@ -1,0 +1,7 @@
+{
+  "name": "ECFoP Velasca Bakery Lab",
+  "description": "Un sito web elegante e funzionale per il laboratorio di panificazione e pasticceria di ECFoP Velasca a Vimercate. Include un assistente AI per consigli gastronomici e ricette.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
