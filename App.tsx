@@ -1,4 +1,4 @@
-
+// This is the main application component
 import React, { useState } from 'react';
 import { Section } from './types';
 import { PRODUCTS } from './constants.tsx';
